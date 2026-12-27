@@ -1,7 +1,7 @@
 {
   "id": "pelisgo",
   "name": "Pelisgo",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "telemetry": true,
   "apiVersion": 31,
   "recommends": [
@@ -222,7 +222,7 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "5269987048d1c34508ba9fa47a9c1894c6bc1ca0025b933d37bb29a12aa4440497b5d25c831f04c8dc2b88cdbfedb3e32ab8b55bc32c68dd44b430ec446ec308"
+    "value": "4723a381b29d281109adbc683514ccca643dbd0c1277b89e0bd7285a8136eb366151f99bf5ebb89128246caa347ab48c4178a9eeb57f1518a027e915cf1d060a"
   },
   "bundles": [
     "xuper-plugin/kino-plugin-kino-resolver"

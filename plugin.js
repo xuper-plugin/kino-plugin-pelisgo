@@ -45,7 +45,7 @@ function readSettings(kino) {
 var kino_plugin_default = {
   id: "pelisgo",
   name: "Pelisgo",
-  version: "0.3.0",
+  version: "0.3.1",
   telemetry: true,
   apiVersion: 31,
   recommends: [
@@ -266,7 +266,7 @@ var kino_plugin_default = {
   },
   signature: {
     authorKey: "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    value: "6fb7687851d6d6e96817bb248245c7417b7ab4b9fe51f112485ace065b19c797999fc0936f512ee3df8705c1ec106cd43c34c6dc8379200d3e568c60b8c4bd08"
+    value: "5269987048d1c34508ba9fa47a9c1894c6bc1ca0025b933d37bb29a12aa4440497b5d25c831f04c8dc2b88cdbfedb3e32ab8b55bc32c68dd44b430ec446ec308"
   },
   bundles: [
     "xuper-plugin/kino-plugin-kino-resolver"
@@ -1416,6 +1416,7 @@ function tgWelcomeView(ctx) {
   return { type: "SingleChildScrollView", key: "tgWelcome", flex: 1, children: [{
     type: "Column",
     key: "tgWelcomeColumn",
+    fill: true,
     padding: { compact: 16, expanded: 24 },
     gap: 16,
     crossAxisAlignment: "center",
@@ -1445,6 +1446,7 @@ function tgHandle(event, k) {
 function tgDecorate(tree, ctx) {
   const t = tgOf(ctx);
   if (!t || !t.fab && !t.welcome || !tree || typeof tree !== "object") return tree;
+  if (!t.welcome && ctx && ctx.device === "tv") return tree;
   if (t.welcome) {
     return {
       type: "Scaffold",

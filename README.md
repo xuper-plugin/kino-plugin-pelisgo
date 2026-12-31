@@ -5,7 +5,7 @@ y buscador). Reproduce por enlaces directos; **sin torrents**.
 
 ## Instalar
 
-En Kino, Plugins ▸ Agregar plugin:
+En Kino: **Plugins ▸ Agregar plugins ▸ +** (en la TV, **Ajustes ▸ Plugins ▸ +**), y escribe:
 
 ```
 xuper-plugin/kino-plugin-pelisgo

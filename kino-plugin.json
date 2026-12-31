@@ -19,6 +19,7 @@
   },
   "entry": "plugin.js",
   "icon": "icon.png",
+  "screenshots": ["previews/1.jpg", "previews/2.jpg", "previews/3.jpg"],
   "description": "Películas y series en español latino, castellano o subtituladas desde Pelisgo",
   "author": "xuper-plugin",
   "homepage": "https://github.com/xuper-plugin/kino-plugin-pelisgo",
